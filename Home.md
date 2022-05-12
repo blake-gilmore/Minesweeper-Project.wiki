@@ -4,6 +4,6 @@
 I will be documenting my progress in learning how to program in c++ to allow the computer to play a game of minesweeper on the base Linux Mines application.
 
 ### My Current Goal
-Set up the repository as needed to be able to push from my computer.
+Learn to make a c++ program that clicks for me on an interval.
 
  
